@@ -1,0 +1,24 @@
+"Sample.Label","species","organ","treatment","patient","Sample.volume","other_notes","replicate","intensityID","extractedID","sample_type","normalization_median"
+"12","Human","Liver","Normal adjacent","Patient 6","11.9 mg",NA,"s11","Helsley0001_MX780462_posBA_12-012 Peak height","12","Sample",2478.81634521484
+"11","Human","Liver","Normal adjacent","Patient 6","21.9 mg",NA,"s11","Helsley0002_MX780462_posBA_11-011 Peak height","11","Sample",2319.02764892578
+"10","Human","Liver","Cancerous","Patient 5","18.9 mg",NA,"s10","Helsley0003_MX780462_posBA_10-010 Peak height","10","Sample",2798.54632568359
+"15","Human","Liver","Cancerous","Patient 7","21.2 mg",NA,"s15","Helsley0004_MX780462_posBA_15-015 Peak height","15","Sample",2515.9931640625
+"16","Human","Liver","Normal adjacent","Patient 8","22.8 mg",NA,"s16","Helsley0005_MX780462_posBA_16-016 Peak height","16","Sample",2432.65856933594
+"9","Human","Liver","Normal adjacent","Patient 5","22.1 mg","No RNA-Seq Data","s9","Helsley0006_MX780462_posBA_9-009 Peak height","9","Sample",2400.90075683594
+"1","Human","Liver","Normal adjacent","Patient 1","10.8 mg",NA,"s1","Helsley0007_MX780462_posBA_1-001 Peak height","1","Sample",1515.49697875977
+"4","Human","Liver","Cancerous","Patient 2","23.1 mg",NA,"s4","Helsley0008_MX780462_posBA_4-004 Peak height","4","Sample",2315.4306640625
+"17","Human","Liver","Cancerous","Patient 8","20.5 mg",NA,"s17","Helsley0009_MX780462_posBA_17-017 Peak height","17","Sample",2685.94067382812
+"6","Human","Liver","Cancerous","Patient 3","26.2 mg",NA,"s6","Helsley0010_MX780462_posBA_6-006 Peak height","6","Sample",2322.63006591797
+"13","Human","Liver","Cancerous","Patient 6","7.3 mg",NA,"s13","Helsley0011_MX780462_posBA_13-013 Peak height","13","Sample",2859.69213867188
+"7","Human","Liver","Normal adjacent","Patient 4","29.1 mg","No RNA-Seq Data","s7","Helsley0012_MX780462_posBA_7-007 Peak height","7","Sample",2019.05035400391
+"3","Human","Liver","Normal adjacent","Patient 2","25.2 mg",NA,"s3","Helsley0013_MX780462_posBA_3-003 Peak height","3","Sample",1958.19378662109
+"5","Human","Liver","Normal adjacent","Patient 3","24.7 mg",NA,"s5","Helsley0014_MX780462_posBA_5-005 Peak height","5","Sample",2600.38037109375
+"14","Human","Liver","Normal adjacent","Patient 7","32.3 mg",NA,"s14","Helsley0015_MX780462_posBA_14-014 Peak height","14","Sample",2041.52923583984
+"2","Human","Liver","Cancerous","Patient 1","25.3 mg",NA,"s2","Helsley0016_MX780462_posBA_2-002 Peak height","2","Sample",3167.84576416016
+"8","Human","Liver","Cancerous","Patient 4","25.1 mg",NA,"s8","Helsley0017_MX780462_posBA_8-008 Peak height","8","Sample",3704.50073242188
+NA,NA,NA,NA,NA,NA,NA,NA,"MtdBlank001_MX780462_posBA_preHelsley0001 Peak height",NA,"Blank",1440.84167480469
+NA,NA,NA,NA,NA,NA,NA,NA,"MtdBlank002_MX780462_posBA_postHelsley0010 Peak height",NA,"Blank",1248.6328125
+NA,NA,NA,NA,NA,NA,NA,NA,"MtdBlank003_MX780462_posBA_postHelsley0017 Peak height",NA,"Blank",1350.93304443359
+NA,NA,NA,NA,NA,NA,NA,NA,"PoolQC001_MX780462_posBA_preHelsley0001 Peak height",NA,"Pooled QC",2998.69708251953
+NA,NA,NA,NA,NA,NA,NA,NA,"PoolQC002_MX780462_posBA_postHelsley0010 Peak height",NA,"Pooled QC",3200.55383300781
+NA,NA,NA,NA,NA,NA,NA,NA,"PoolQC003_MX780462_posBA_postHelsley0017 Peak height",NA,"Pooled QC",3194.61486816406

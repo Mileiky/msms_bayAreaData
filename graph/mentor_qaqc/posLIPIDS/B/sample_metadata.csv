@@ -1,0 +1,24 @@
+"label","specimen_id","class","patient","intensityID","biological","zero_percentage"
+"S5","5","Non-Cancerous","Patient 3","Helsley0001_MX780438_posLIPIDS_5-005 Peak height",TRUE,26.775234741784
+"S4","4","Tumor","Patient 2","Helsley0002_MX780438_posLIPIDS_4-004_2 Peak height",TRUE,24.8826291079812
+"S9","9","Non-Cancerous","Patient 5","Helsley0003_MX780438_posLIPIDS_9-009 Peak height",TRUE,24.4718309859155
+"S16","16","Non-Cancerous","Patient 8","Helsley0004_MX780438_posLIPIDS_16-016 Peak height",TRUE,24.408255086072
+"S2","2","Tumor","Patient 1","Helsley0005_MX780438_posLIPIDS_2-002 Peak height",TRUE,25.9145148669797
+"S6","6","Tumor","Patient 3","Helsley0006_MX780438_posLIPIDS_6-006 Peak height",TRUE,24.5892018779343
+"S12","12","Non-Cancerous","Patient 6","Helsley0007_MX780438_posLIPIDS_12-012 Peak height",TRUE,25.1711658841941
+"S13","13","Tumor","Patient 6","Helsley0008_MX780438_posLIPIDS_13-013_2 Peak height",TRUE,24.1441705790297
+"S8","8","Tumor","Patient 4","Helsley0009_MX780438_posLIPIDS_8-008 Peak height",TRUE,24.2957746478873
+"S15","15","Tumor","Patient 7","Helsley0010_MX780438_posLIPIDS_15-015 Peak height",TRUE,24.3838028169014
+"S10","10","Tumor","Patient 5","Helsley0011_MX780438_posLIPIDS_10-010 Peak height",TRUE,26.8045774647887
+"S3","3","Non-Cancerous","Patient 2","Helsley0012_MX780438_posLIPIDS_3-003 Peak height",TRUE,23.3568075117371
+"S17","17","Tumor","Patient 8","Helsley0013_MX780438_posLIPIDS_17-017 Peak height",TRUE,24.6576682316119
+"S7","7","Non-Cancerous","Patient 4","Helsley0014_MX780438_posLIPIDS_7-007 Peak height",TRUE,23.1073943661972
+"S11","11","Non-Cancerous","Patient 6","Helsley0015_MX780438_posLIPIDS_11-011 Peak height",TRUE,24.5549687010955
+"S1","1","Non-Cancerous","Patient 1","Helsley0016_MX780438_posLIPIDS_1-001 Peak height",TRUE,22.5352112676056
+"S14","14","Non-Cancerous","Patient 7","Helsley0017_MX780438_posLIPIDS_14-014 Peak height",TRUE,23.3176838810642
+"Blank1",NA,"Blank","Blank","MtdBlank001_MX780438_posLIPIDS_preHelsley0001 Peak height",FALSE,19.5129107981221
+"Blank2",NA,"Blank","Blank","MtdBlank002_MX780438_posLIPIDS_postHelsley0010 Peak height",FALSE,19.6449530516432
+"Blank3",NA,"Blank","Blank","MtdBlank003_MX780438_posLIPIDS_postHelsley0017 Peak height",FALSE,20.3589593114241
+"PoolQC1",NA,"Pooled","Pooled","PoolQC001_MX780438_posLIPIDS_preHelsley0001 Peak height",FALSE,22.7650625978091
+"PoolQC2",NA,"Pooled","Pooled","PoolQC002_MX780438_posLIPIDS_postHelsley0010 Peak height",FALSE,23.6844679186228
+"PoolQC3",NA,"Pooled","Pooled","PoolQC003_MX780438_posLIPIDS_postHelsley0017 Peak height",FALSE,24.7310250391236

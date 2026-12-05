@@ -1,0 +1,15 @@
+mode,export,features,samples,pngs,status
+negHILIC,A,28739,23,8,passed
+negHILIC,B,28775,23,8,passed
+negHILIC,C,28733,23,8,passed
+negHILIC,D,28777,23,8,passed
+negHILIC,aggregate,1033,23,8,passed
+negLIPIDS,A,11372,23,8,passed
+negLIPIDS,B,11372,23,8,passed
+negLIPIDS,aggregate,169,23,8,passed
+posHILIC,A,121306,23,8,passed
+posHILIC,B,121318,23,8,passed
+posHILIC,aggregate,1021,23,8,passed
+posLIPIDS,A,20454,23,8,passed
+posLIPIDS,B,20448,23,8,passed
+posLIPIDS,aggregate,477,23,8,passed

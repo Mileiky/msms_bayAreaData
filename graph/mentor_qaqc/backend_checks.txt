@@ -1,0 +1,3 @@
+Passed: 21 tied/missing synthetic pair comparisons against brute-force counts;
+121306-feature reverse ordering returns -1.
+All figure correlations use every input row; no random subsampling.

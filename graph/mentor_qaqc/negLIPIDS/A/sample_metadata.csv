@@ -1,0 +1,24 @@
+"label","specimen_id","class","patient","intensityID","biological","zero_percentage"
+"S5","5","Non-Cancerous","Patient 3","Helsley0001_MX780438_negLIPIDS_5-005 Peak height",TRUE,20.6999648258881
+"S4","4","Tumor","Patient 2","Helsley0002_MX780438_negLIPIDS_4-004 Peak height",TRUE,12.5483644037988
+"S9","9","Non-Cancerous","Patient 5","Helsley0003_MX780438_negLIPIDS_9-009 Peak height",TRUE,11.8097080548716
+"S16","16","Non-Cancerous","Patient 8","Helsley0004_MX780438_negLIPIDS_16-016 Peak height",TRUE,14.8346816742877
+"S2","2","Tumor","Patient 1","Helsley0005_MX780438_negLIPIDS_2-002 Peak height",TRUE,14.2015476609216
+"S6","6","Tumor","Patient 3","Helsley0006_MX780438_negLIPIDS_6-006 Peak height",TRUE,13.498065423848
+"S12","12","Non-Cancerous","Patient 6","Helsley0007_MX780438_negLIPIDS_12-012 Peak height",TRUE,16.3471684839958
+"S13","13","Tumor","Patient 6","Helsley0008_MX780438_negLIPIDS_13-013 Peak height",TRUE,12.7330284910306
+"S8","8","Tumor","Patient 4","Helsley0009_MX780438_negLIPIDS_8-008 Peak height",TRUE,11.5898698557861
+"S15","15","Tumor","Patient 7","Helsley0010_MX780438_negLIPIDS_15-015 Peak height",TRUE,14.6588111150193
+"S10","10","Tumor","Patient 5","Helsley0011_MX780438_negLIPIDS_10-010 Peak height",TRUE,12.0735138937742
+"S3","3","Non-Cancerous","Patient 2","Helsley0012_MX780438_negLIPIDS_3-003 Peak height",TRUE,16.4087231797397
+"S17","17","Tumor","Patient 8","Helsley0013_MX780438_negLIPIDS_17-017 Peak height",TRUE,13.3749560323602
+"S7","7","Non-Cancerous","Patient 4","Helsley0014_MX780438_negLIPIDS_7-007 Peak height",TRUE,13.2254660569821
+"S11","11","Non-Cancerous","Patient 6","Helsley0015_MX780438_negLIPIDS_11-011 Peak height",TRUE,17.1825536405206
+"S1","1","Non-Cancerous","Patient 1","Helsley0016_MX780438_negLIPIDS_1-001 Peak height",TRUE,17.46394653535
+"S14","14","Non-Cancerous","Patient 7","Helsley0017_MX780438_negLIPIDS_14-014 Peak height",TRUE,12.8561378825185
+"Blank1",NA,"Blank","Blank","MtdBlank001_MX780438_negLIPIDS_preHelsley0001 Peak height",FALSE,31.6039395005276
+"Blank2",NA,"Blank","Blank","MtdBlank002_MX780438_negLIPIDS_postHelsley0010 Peak height",FALSE,30.7773478719662
+"Blank3",NA,"Blank","Blank","MtdBlank003_MX780438_negLIPIDS_postHelsley0017 Peak height",FALSE,30.5926837847344
+"PoolQC1",NA,"Pooled","Pooled","PoolQC001_MX780438_negLIPIDS_preHelsley0001 Peak height",FALSE,10.0158283503342
+"PoolQC2",NA,"Pooled","Pooled","PoolQC002_MX780438_negLIPIDS_postHelsley0010 Peak height",FALSE,10.0773830460781
+"PoolQC3",NA,"Pooled","Pooled","PoolQC003_MX780438_negLIPIDS_postHelsley0017 Peak height",FALSE,9.67288075976082

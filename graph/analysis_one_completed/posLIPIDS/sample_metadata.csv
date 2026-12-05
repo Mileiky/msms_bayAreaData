@@ -1,0 +1,24 @@
+"Sample.Label","species","organ","treatment","patient","Sample.volume","other_notes","replicate","intensityID","extractedID","sample_type","normalization_median"
+"5","Human","Liver","Normal adjacent","Patient 3","24.7 mg",NA,"s5","Helsley0001_MX780438_posLIPIDS_5-005 Peak height","5","Sample",7314.31298828125
+"4","Human","Liver","Cancerous","Patient 2","23.1 mg",NA,"s4","Helsley0002_MX780438_posLIPIDS_4-004_2 Peak height","4","Sample",5872.66430664062
+"9","Human","Liver","Normal adjacent","Patient 5","22.1 mg","No RNA-Seq Data","s9","Helsley0003_MX780438_posLIPIDS_9-009 Peak height","9","Sample",7689.18505859375
+"16","Human","Liver","Normal adjacent","Patient 8","22.8 mg",NA,"s16","Helsley0004_MX780438_posLIPIDS_16-016 Peak height","16","Sample",6386.80810546875
+"2","Human","Liver","Cancerous","Patient 1","25.3 mg",NA,"s2","Helsley0005_MX780438_posLIPIDS_2-002 Peak height","2","Sample",6478.14538574219
+"6","Human","Liver","Cancerous","Patient 3","26.2 mg",NA,"s6","Helsley0006_MX780438_posLIPIDS_6-006 Peak height","6","Sample",5146.37622070312
+"12","Human","Liver","Normal adjacent","Patient 6","11.9 mg",NA,"s11","Helsley0007_MX780438_posLIPIDS_12-012 Peak height","12","Sample",7483.61840820312
+"13","Human","Liver","Cancerous","Patient 6","7.3 mg",NA,"s13","Helsley0008_MX780438_posLIPIDS_13-013_2 Peak height","13","Sample",6315.19030761719
+"8","Human","Liver","Cancerous","Patient 4","25.1 mg",NA,"s8","Helsley0009_MX780438_posLIPIDS_8-008 Peak height","8","Sample",6078.89770507812
+"15","Human","Liver","Cancerous","Patient 7","21.2 mg",NA,"s15","Helsley0010_MX780438_posLIPIDS_15-015 Peak height","15","Sample",6524.09326171875
+"10","Human","Liver","Cancerous","Patient 5","18.9 mg",NA,"s10","Helsley0011_MX780438_posLIPIDS_10-010 Peak height","10","Sample",9234.89965820312
+"3","Human","Liver","Normal adjacent","Patient 2","25.2 mg",NA,"s3","Helsley0012_MX780438_posLIPIDS_3-003 Peak height","3","Sample",5852.97241210938
+"17","Human","Liver","Cancerous","Patient 8","20.5 mg",NA,"s17","Helsley0013_MX780438_posLIPIDS_17-017 Peak height","17","Sample",6912.20532226562
+"7","Human","Liver","Normal adjacent","Patient 4","29.1 mg","No RNA-Seq Data","s7","Helsley0014_MX780438_posLIPIDS_7-007 Peak height","7","Sample",5979.00610351562
+"11","Human","Liver","Normal adjacent","Patient 6","21.9 mg",NA,"s11","Helsley0015_MX780438_posLIPIDS_11-011 Peak height","11","Sample",6512.1171875
+"1","Human","Liver","Normal adjacent","Patient 1","10.8 mg",NA,"s1","Helsley0016_MX780438_posLIPIDS_1-001 Peak height","1","Sample",5540.19799804688
+"14","Human","Liver","Normal adjacent","Patient 7","32.3 mg",NA,"s14","Helsley0017_MX780438_posLIPIDS_14-014 Peak height","14","Sample",7400.42504882812
+NA,NA,NA,NA,NA,NA,NA,NA,"MtdBlank001_MX780438_posLIPIDS_preHelsley0001 Peak height",NA,"Blank",3787.55859375
+NA,NA,NA,NA,NA,NA,NA,NA,"MtdBlank002_MX780438_posLIPIDS_postHelsley0010 Peak height",NA,"Blank",3752.34857177734
+NA,NA,NA,NA,NA,NA,NA,NA,"MtdBlank003_MX780438_posLIPIDS_postHelsley0017 Peak height",NA,"Blank",3516.47973632812
+NA,NA,NA,NA,NA,NA,NA,NA,"PoolQC001_MX780438_posLIPIDS_preHelsley0001 Peak height",NA,"Pooled QC",7345.92822265625
+NA,NA,NA,NA,NA,NA,NA,NA,"PoolQC002_MX780438_posLIPIDS_postHelsley0010 Peak height",NA,"Pooled QC",7715.54895019531
+NA,NA,NA,NA,NA,NA,NA,NA,"PoolQC003_MX780438_posLIPIDS_postHelsley0017 Peak height",NA,"Pooled QC",7024.78479003906

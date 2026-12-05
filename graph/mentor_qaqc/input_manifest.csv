@@ -1,0 +1,15 @@
+mode,export,kind,input,sha256,features,samples,all_zero_features
+negHILIC,A,parent,data/negHILIC/A/parent.csv,6cae433c1f893de17942e71aa228ebef58b35c4f32c59066718fbbec727f8d22,28739,23,1
+negHILIC,B,parent,data/negHILIC/B/parent.csv,28dc9ba5839625503f8cac6de3e638fb390c001e4e2c59ea6345f33652516e7e,28775,23,1
+negHILIC,C,parent,data/negHILIC/C/parent.csv,9ff7759cad148b8387c5c9b4be5b3224b11bb4d4892bf7edb223157917d15834,28733,23,1
+negHILIC,D,parent,data/negHILIC/D/parent.csv,01e181537235df44b72644dcf8c7f51d669eb8eb2fee341cc944584f4526c4d2,28777,23,2
+negHILIC,aggregate,aggregate,data/negHILIC/run_aggregate.json,8cd62070e0cea63ab53cf2c5a2f80c83395df64cb39df9fef4868a27caeb9495,1033,23,1
+negLIPIDS,A,parent,data/negLIPIDS/A/parent.csv,99981047c02c2dccc44c1e702558fecea74eb706d8e25c22074acc27ac0f9836,11372,23,0
+negLIPIDS,B,parent,data/negLIPIDS/B/parent.csv,36baf19a6f116bfca20feca649c7017fb4e77e7be68563009f7c48654e24b90d,11372,23,0
+negLIPIDS,aggregate,aggregate,data/negLIPIDS/run_aggregate.json,5a62b008afa9d749ba3e548bb1136f5ea817a891da62d1d57d2325ba5f0d9272,169,23,0
+posHILIC,A,parent,data/posHILIC/A/parent.csv,88e9d1956a6e3d5000c2b20e8d9fb60a8ce14ef3ad26e687c590d5eba909c4b6,121306,23,990
+posHILIC,B,parent,data/posHILIC/B/parent.csv,30a3db9943717645638a74c03ab07b90d9d7fe888bc44b5f796d5f49ecdb4622,121318,23,987
+posHILIC,aggregate,aggregate,data/posHILIC/run_aggregate.json,51da2a2dac8b68fac4f29475b2f6d66e737a92ae3f22edc29b348e4b5c57d346,1021,23,0
+posLIPIDS,A,parent,data/posLIPIDS/A/parent.csv,af378dc7e3fbc5497da0b8db1c23fc34b758dd525442933445f4f52af78a1690,20454,23,12
+posLIPIDS,B,parent,data/posLIPIDS/B/parent.csv,e66a124db2b45f76ae6578bdf807f0535c53c7822b8df6eb22a031dac4595314,20448,23,12
+posLIPIDS,aggregate,aggregate,data/posLIPIDS/run_aggregate.json,fc9d0af0d50df6a1015fee874ca7bf4f570cb03ab6e6a55174a4e582c9cf0555,477,23,5
