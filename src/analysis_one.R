@@ -1,4 +1,4 @@
-#' R script for analyzing annotated pathway data produced from the West Coast
+#' R script for analyzing annotated pathway data produced from a West Coast lab
 #' Last modified by Kyle, 12/2/2026
 
 # Load packages ----
@@ -14,6 +14,7 @@ library(ICIKendallTau)
 library(visualizationQualityControl)
 library(ComplexHeatmap)
 library(viridis)
+library(ggforce)
 
 library(DESeq2)
 
@@ -97,7 +98,7 @@ counts_negHILIC = assays(se_negHILIC)$abundance |>
 ggplot(counts_negHILIC, aes(x=log10(value), y=sample_IDs)) +
   geom_boxplot() 
 
-# function (should move to top): Median normalization w/ 0s removed (0 to na)
+# function (should move to top): Median normalization (vals/median per sample) w/ 0s removed (0 to na)
 normalize_se = function(se_object) {
   counts_se = assays(se_object)$abundance
   counts_se[counts_se == 0] = NA
@@ -136,17 +137,23 @@ ggplot(patient_negHILIC_scores, aes(x = PC1, y = PC2, color = treatment)) +
 
 colSums(is.na(assays(se_patient_negHILIC)$normalized))
 
-# Correlation (and Heatmaps) This is all copy pasted, I gotta work on it ----
+# Correlation (and Heatmaps) ----
 # Calculate correlation vs other members of group, use 1.5 iqr for outliers
-rownames(sample_info) = sample_info$id
-data_cor = ICIKendallTau::ici_kendalltau(exp_data)
-data_order = similarity_reorderbyclass(data_cor$cor, sample_info[, "class", drop = FALSE], transform = "sub_1")
+# To do: extract the normalized assays, preform icikendalltau, producing 17x17 matrices in data_cor
+# Create median ICI within class, and sort by group
+# Outlier detection within class
+# Return list of outliers
 
+# Runs ICI on the normalized assays; Kendall Tau is (concordant pairs - discordant pairs)/(total pairs)
+data_cor = ICIKendallTau::ici_kendalltau(assays(se_negHILIC)$normalized)
+
+# Creating visqc_heatmap
 data_legend = generate_group_colors(2)
 names(data_legend) = c("grp1", "grp2")
 row_data = sample_info[, "class", drop = FALSE]
 row_annotation = list(class = data_legend)
 
+library(viridis)
 suppressPackageStartupMessages(library(circlize))
 colormap = colorRamp2(seq(0.3, 1, length.out = 50), viridis::viridis(50))
 
@@ -155,4 +162,47 @@ visqc_heatmap(data_cor$cor, colormap, "Correlation", row_color_data = row_data,
               col_color_list = row_annotation, row_order = data_order$indices,
               column_order = data_order$indices)
 
-# Outlier detection
+# Median correlation by group
+# Subset existing data_cor$cor to the 17 patient samples
+patient_cor = data_cor$cor[patient_negHILIC_index, patient_negHILIC_index]
+patient_classes = se_negHILIC_colData$treatment[patient_negHILIC_index]
+
+# Shorten the long filename IDs to extractedID (e.g., "005") so plot labels are readable
+rownames(patient_cor) = se_negHILIC_colData$extractedID[patient_negHILIC_index]
+colnames(patient_cor) = se_negHILIC_colData$extractedID[patient_negHILIC_index]
+
+# Calculate median ICI correlation within each treatment group
+data_medcor = visualizationQualityControl::median_correlations(
+  patient_cor,
+  patient_classes
+)
+
+# 1.5 iqr outliers within each treatment group
+data_medcor = data_medcor |>
+  dplyr::group_by(sample_class) |>
+  dplyr::mutate(
+    q1 = quantile(med_cor, 0.25),
+    iqr = IQR(med_cor),
+    is_outlier = med_cor < (q1 - 1.5 * iqr)
+  ) |>
+  dplyr::ungroup()
+
+ggplot(data_medcor, aes(x = sample_class, y = med_cor, color = sample_class, group = sample_class)) +
+  geom_sina(aes(shape = is_outlier), size = 3, maxwidth = 0.2, seed = 43) +
+  ggrepel::geom_text_repel(
+    aes(label = sample_id),
+    stat = "sina",
+    maxwidth = 0.2,
+    seed = 43,
+    show.legend = FALSE
+  ) +
+  scale_color_manual(values = c("#D55E00", "#0072B2"), name = "Sample Group") +
+  scale_shape_manual(values = c("FALSE" = 16, "TRUE" = 17), name = "Outliers") +
+  labs(
+    title = "Median Sample Correlation",
+    x = "Treatment Group",
+    y = "Median ICI Kendall-tau Correlation"
+  ) +
+  theme_minimal()
+
+

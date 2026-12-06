@@ -1,0 +1,4 @@
+"sample_id","specimen_id","sample_class","med_cor","lower_fence","injection_id"
+"S1","1","Normal adjacent",0.48897841827574,0.577859671003831,"Helsley0007_MX780462_posBA_1-001 Peak height"
+"S7","7","Normal adjacent",0.571421928667982,0.577859671003831,"Helsley0012_MX780462_posBA_7-007 Peak height"
+"S8","8","Cancerous",0.561559039926159,0.565045199036153,"Helsley0017_MX780462_posBA_8-008 Peak height"
